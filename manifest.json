@@ -1,2 +1,1 @@
-{"name":"Summit – Peaks Fitness Coach","short_name":"Summit","start_url":"./","scope":"./","display":"standalone","background_color":"#0f1f1a","theme_color":"#0f1f1a",
- "icons":[{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Forge — Train. Fuel. Transform.","short_name":"Forge","description":"Personal fitness, fuel, body and spirit tracking with adaptive recommendations.","start_url":"./","scope":"./","display":"standalone","background_color":"#090a0c","theme_color":"#0b0c0f","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
