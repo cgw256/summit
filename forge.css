@@ -22,3 +22,20 @@ nav .center img{margin-top:-21px}
 .backbtn{justify-self:start;min-height:46px;min-width:92px;padding:8px 12px;border-radius:13px;background:#1a1c22;color:var(--ink);border:1px solid var(--line);font-weight:800;font-size:15px;text-align:left}
 .closebtn{justify-self:end;min-width:46px;min-height:46px;box-shadow:0 0 0 1px #ffffff10}
 @media(display-mode:standalone){body{min-height:100dvh}header{padding-top:calc(env(safe-area-inset-top,0px) + 2px)}.sheet>div{height:calc(100dvh - env(safe-area-inset-top,0px));max-height:calc(100dvh - env(safe-area-inset-top,0px))}}
+
+
+/* Forge v1.3 — responsive iPhone header + safe-area hardening */
+:root{--forge-safe-top:env(safe-area-inset-top,0px);--forge-safe-bottom:env(safe-area-inset-bottom,0px)}
+html,body{width:100%;max-width:100%;background:#090a0c}
+body{padding:0;margin:0;min-height:100svh;min-height:100dvh}
+/* Main app header stays in normal document flow with an opaque background. This keeps the brand line below iOS' blurred status-bar region. */
+header{position:relative!important;inset:auto!important;z-index:4;padding:max(8px,calc(var(--forge-safe-top) + 3px)) clamp(14px,4vw,20px) 9px!important;min-height:0!important;background:#090a0c!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;align-items:center!important}
+header>div:first-child{min-width:0;max-width:calc(100vw - 78px)}
+header .eyebrow{font-size:clamp(8px,2.4vw,10px)!important;letter-spacing:clamp(.065em,.32vw,.14em)!important;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:clip;margin:0 0 3px!important;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
+header h1{font-size:clamp(24px,7vw,30px)!important;line-height:1;letter-spacing:clamp(.04em,.18vw,.07em)!important}
+header>.iconbtn{flex:0 0 44px;min-width:44px;height:44px;margin-left:10px}
+main{padding-top:2px!important;padding-bottom:calc(74px + max(8px,var(--forge-safe-bottom)))!important;min-height:auto!important}
+nav{position:fixed;left:0;right:0;bottom:0!important;margin:0!important;min-height:calc(70px + max(0px,var(--forge-safe-bottom)))!important;padding:8px 5px max(8px,var(--forge-safe-bottom))!important;background:#0e0f13!important}
+.sheet>div{height:calc(100dvh - var(--forge-safe-top))!important;max-height:calc(100dvh - var(--forge-safe-top))!important;margin-top:var(--forge-safe-top);padding-bottom:calc(18px + var(--forge-safe-bottom))!important}
+.sheethead{top:0!important;padding:9px 15px!important;margin:0 -15px 10px!important;background:#0d0f13!important}
+@media(max-width:360px){header .eyebrow{font-size:7.8px!important;letter-spacing:.055em!important}header h1{font-size:23px!important}.sheethead{grid-template-columns:84px minmax(0,1fr) 48px}.backbtn{min-width:80px;padding-left:9px}}
