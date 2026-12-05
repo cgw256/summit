@@ -39,3 +39,6 @@ nav{position:fixed;left:0;right:0;bottom:0!important;margin:0!important;min-heig
 .sheet>div{height:calc(100dvh - var(--forge-safe-top))!important;max-height:calc(100dvh - var(--forge-safe-top))!important;margin-top:var(--forge-safe-top);padding-bottom:calc(18px + var(--forge-safe-bottom))!important}
 .sheethead{top:0!important;padding:9px 15px!important;margin:0 -15px 10px!important;background:#0d0f13!important}
 @media(max-width:360px){header .eyebrow{font-size:7.8px!important;letter-spacing:.055em!important}header h1{font-size:23px!important}.sheethead{grid-template-columns:84px minmax(0,1fr) 48px}.backbtn{min-width:80px;padding-left:9px}}
+
+/* Forge 2.7 planning blocks */
+.blockline{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.blockline:last-child{border-bottom:0}.altbtn{margin-left:auto;padding:6px 9px;font-size:11px}.list .row>span{min-width:0;flex:1}
