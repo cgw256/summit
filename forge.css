@@ -42,3 +42,5 @@ nav{position:fixed;left:0;right:0;bottom:0!important;margin:0!important;min-heig
 
 /* Forge 2.7 planning blocks */
 .blockline{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.blockline:last-child{border-bottom:0}.altbtn{margin-left:auto;padding:6px 9px;font-size:11px}.list .row>span{min-width:0;flex:1}
+
+.forge-review-due{border:2px solid #ffad55;background:linear-gradient(135deg,#612909,#b94d08)}.forge-review-due .small{color:#fff2dd}.cardtitle .ghost{font-size:11px;padding:7px 9px}
